@@ -1,6 +1,3 @@
-Setting Up Your Development Environment
-=======================================
-
 In order to develop for STM32-based boards, there are a few tools that you will need to get started:
 
 1. An STM32-based board
